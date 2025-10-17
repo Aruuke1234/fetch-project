@@ -1,0 +1,15 @@
+.item {
+    width: 1500px;
+    height: 100px;
+    display: flex;
+    gap: 100px;
+    margin: auto;
+    background-color: pink;
+    
+  
+}
+.pip {
+    margin: auto;
+color: white;
+font-size: 30px;
+}

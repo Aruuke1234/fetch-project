@@ -1,0 +1,53 @@
+.street {
+    width: 1500px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-left: 150px;
+    gap: 90px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.home img{
+    margin: 10px;
+    width: 300px;
+    height: 250px;
+    border-radius: 14px;
+    margin-left: 50px;
+    
+}
+.home {
+    padding-top: 20px;
+    position: relative;
+    width: 400px;
+    height: 420px;
+    box-shadow: 0 4px 20px rgb(66, 78, 246);
+    border-radius: 10px;
+     background-color: rgb(219, 224, 251);
+    
+}
+.home:hover {
+    transform: translateY(-18px) scale(1.05);
+    
+}
+
+
+
+.home h4 {
+    margin-left: 100px;
+    margin-bottom: 4px;
+}
+.home button {
+    width: 140px;
+    height: 33px;
+    background-color:rgb(45, 68, 220);
+    color: white;
+    font-size: 14px;
+    margin-left: 100px;
+   
+}
+.home h2 {
+ margin-top: 20px;
+ margin-left: 100px;
+}

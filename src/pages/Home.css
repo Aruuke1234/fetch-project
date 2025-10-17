@@ -1,0 +1,54 @@
+.bag {
+    width: 1500px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-left: 150px;
+    gap: 90px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.box img{
+   margin: 10px;
+   width: 300px;
+   height: 300px;
+    
+}
+.box {
+    width: 380px;
+    height: 450px;
+    box-shadow: 0 4px 20px rgb(204, 178, 183);
+    border-radius: 10px;
+    
+}
+.box:hover {
+    transform: translateY(-18px) scale(1.05);
+    
+}
+
+.box h3{
+    margin-left: 90px;
+    /* margin: auto; */
+}
+.box p {
+    margin-left: 40px;
+}
+.box h4 {
+    margin-left: 160px;
+    margin-bottom: 4px;
+}
+.box button {
+    width: 140px;
+    height: 33px;
+    background-color: rgb(250, 173, 186);
+    color: white;
+    font-size: 14px;
+    margin-left: 100px;
+   
+}
+.home h1 {
+    margin-left: 700px;
+    margin-bottom: 70px;
+    margin-top: 40px;
+}
